@@ -1,0 +1,3 @@
+# Smol Developer
+
+Windows reference.
